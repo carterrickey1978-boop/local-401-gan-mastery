@@ -1,0 +1,33 @@
+{
+  "name": "IBEW Local 401 GAN Mastery",
+  "short_name": "401 GAN",
+  "description": "IBEW Local 401 GAN aptitude test study app: tutor, drills, timed exam, 401 hub. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "en-US",
+  "theme_color": "#0b0f17",
+  "background_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
